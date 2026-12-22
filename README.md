@@ -2,7 +2,7 @@
 
 <p align="center">Stops your MacBook from sleeping, even with the lid closed.<br>Click the notch to turn it on.</p>
 
-<p align="center"><img src="docs/panel.png" width="400" alt="The NotchAwake panel below the notch, with keep-awake on for 2 hours"></p>
+<p align="center"><img src="docs/overview.png" width="890" alt="NotchAwake in light and dark mode: running for 2 hours, running until a chosen time, the Settings page, the three notch styles (light, coffee icon, icon and time left) and the five colors (orange, green, blue, pink, purple)"></p>
 
 <p align="center"><a href="#install">Install</a> · <a href="#use">Use</a> · <a href="#how-lid-closed-mode-works">How it works</a> · <a href="#uninstall">Uninstall</a></p>
 
@@ -66,8 +66,6 @@ Click the notch to open the controls, and click it again to close them. If no sc
 | **Keep Screen On** | Stops the screen turning off. Leave it off to save battery; your apps keep running either way. |
 | **Run with Lid Closed** | Keeps the Mac running when you shut the lid. Asks for an administrator password the first time. |
 | **Settings** | Style and color at the notch, and **Open at Login**. |
-
-![The Settings page, with the coffee cup and time left beside the notch](docs/settings.png)
 
 ### Before you close the lid and go
 
